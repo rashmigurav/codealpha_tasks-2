@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Awareness Training</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Phishing Awareness Training</h1>
+            <p>Learn to identify and avoid cyber threats.</p>
+        </header>
+
+        <section id="what-is-phishing">
+            <h2>What is Phishing?</h2>
+            <p>Phishing is a type of cyber attack where criminals impersonate legitimate organizations via email, text message, or other means to steal sensitive information like login credentials and credit card numbers.</p>
+        </section>
+
+        <section id="recognizing-phishing">
+            <h2>How to Recognize Phishing Emails and Fake Websites</h2>
+            <ul>
+                <li><strong>Suspicious Sender Address:</strong> Look closely at the email address. Attackers often use addresses that are slightly misspelled (e.g., "support@microsft.com").</li>
+                <li><strong>Urgent or Threatening Language:</strong> Phrases like "Urgent Action Required" or "Your Account Will Be Suspended" create a sense of panic.</li>
+                <li><strong>Generic Greetings:</strong> Vague greetings like "Dear Valued Customer" can be a red flag. Legitimate companies usually use your name.</li>
+                <li><strong>Spelling and Grammar Mistakes:</strong> Professional organizations rarely send out emails with obvious errors.</li>
+                <li><strong>Unexpected Attachments or Links:</strong> Be wary of attachments you weren't expecting. Hover over links to see the actual URL before clicking. It might look legitimate but lead somewhere else.</li>
+            </ul>
+        </section>
+
+        <section id="social-engineering">
+            <h2>Common Social Engineering Tactics</h2>
+            <p>Attackers manipulate human psychology to trick you. Common tactics include:</p>
+            <ul>
+                <li><strong>Creating a Sense of Urgency:</strong> Making you feel like you must act immediately.</li>
+                <li><strong>Appealing to Authority:</strong> Pretending to be a CEO, a government agency (like the IRS), or law enforcement.</li>
+                <li><strong>Instilling Fear:</strong> Threatening you with negative consequences if you don't comply.</li>
+                <li><strong>Offering Something Too Good to Be True:</strong> Promising prizes, money, or unbelievable discounts.</li>
+            </ul>
+        </section>
+        
+        <section id="example">
+            <h2>Real-World Example</h2>
+            <p>Below is a typical example of a phishing email. Notice the red flags.</p>
+            <div class="email-example">
+                <div class="email-header">
+                    <p><strong>From:</strong> PayPaI Support &lt;secure-alert@paypai-services.com&gt;</p>
+                    <p><strong>Subject:</strong> [Urgent] Your Account Has Been Limited</p>
+                </div>
+                <div class="email-body">
+                    <p>Dear Customer,</p>
+                    <p>We detected unusual activity on your account. For your safety, we have temporarily limited what you can do with your account.</p>
+                    <p>To restore full access, please verify your identity by clicking the link below and updating your information.</p>
+                    <a href="#" id="phishing-link-example" class="fake-link">Click Here to Verify Your Account</a>
+                    <p>Thank you,</p>
+                    <p>The PayPaI Team</p>
+                </div>
+            </div>
+            <p><strong>Red Flags in this example:</strong> The sender's email uses "PayPaI" (with a capital "i"), the link goes to a non-PayPal domain, and it uses urgent language.</p>
+        </section>
+
+        <section id="best-practices">
+            <h2>Best Practices to Stay Safe</h2>
+            <ul>
+                <li><strong>Think Before You Click:</strong> Always be skeptical of unsolicited emails.</li>
+                <li><strong>Verify the Sender:</strong> If an email seems suspicious, contact the organization directly using a phone number or website you know is legitimate.</li>
+                <li><strong>Use Multi-Factor Authentication (MFA):</strong> MFA provides an extra layer of security, making it harder for attackers to access your accounts even if they steal your password.</li>
+                <li><strong>Keep Software Updated:</strong> Regularly update your browser, operating system, and antivirus software.</li>
+            </ul>
+        </section>
+
+        <section id="quiz">
+            <h2>Test Your Knowledge!</h2>
+            <div id="quiz-container">
+                <!-- Quiz questions will be inserted here by JavaScript -->
+            </div>
+            <button id="submit-quiz">Submit Answers</button>
+            <div id="quiz-results"></div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
